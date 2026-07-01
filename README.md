@@ -34,9 +34,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/aman279-gif/DSA/tree/master/0041-first-missing-positive) |
 | [0160-intersection-of-two-linked-lists](https://github.com/aman279-gif/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 ## Recursion
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/aman279-gif/DSA/tree/master/0203-remove-linked-list-elements) |
+## Array
+|  |
+| ------- |
+| [0041-first-missing-positive](https://github.com/aman279-gif/DSA/tree/master/0041-first-missing-positive) |
 <!---LeetCode Topics End-->
