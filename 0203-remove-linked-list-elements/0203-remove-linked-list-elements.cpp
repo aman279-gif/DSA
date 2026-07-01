@@ -11,17 +11,20 @@
 class Solution {
 public:
     ListNode* removeElements(ListNode* head, int val) {
-        ListNode** curr = &head; 
-        
-        while (*curr != nullptr) {
-            if ((*curr)->val == val) {
-                ListNode* toDelete = *curr;
-                *curr = (*curr)->next;  
-                delete toDelete;
-            } else {
-                curr = &((*curr)->next); 
-                 
+        while(head != NULL && head->val == val) {
+            head = head->next;
+        }
+        ListNode* temp = head;
+        ListNode* prev= NULL;
+        while(temp != NULL) {
+            if(temp -> val == val) {
+                prev -> next = temp->next;
             }
+            else{
+                prev = temp;
+            }
+            temp = temp->next;
+            
         }
         return head;
     }
