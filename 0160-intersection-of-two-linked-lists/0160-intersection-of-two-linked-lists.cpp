@@ -8,29 +8,26 @@
  */
 class Solution {
 public:
-    ListNode* getIntersectionNode(ListNode *headA, ListNode *headB) {
+    ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {
 
-        map< ListNode*, int> mpp;
+        ListNode* t1 = headA;
+        ListNode* t2 = headB;
 
-         ListNode* temp = headA;
+        if(headA == NULL || headB == NULL) return NULL;
 
-         while(temp != NULL){
 
-            mpp[temp] = 1;
-            temp = temp->next;
+        while( t1 != t2){
 
-         }
-         temp = headB;
+            t1 = t1->next;
+            t2 = t2->next;
 
-         while(temp != NULL){
+            if(t1 == t2) return t1;
 
-            if(mpp.find(temp) != mpp.end()){
+            if( t1 == NULL) t1 = headB;
+            if( t2 == NULL) t2 = headA;
+        } 
 
-                return temp;
-            }
-            temp = temp->next;
-         }
+        return t1;
         
-        return NULL;
     }
 };
