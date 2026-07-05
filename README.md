@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/aman279-gif/DSA/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/aman279-gif/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/aman279-gif/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/aman279-gif/DSA/tree/master/0142-linked-list-cycle-ii) |
@@ -45,9 +46,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/aman279-gif/DSA/tree/master/0002-add-two-numbers) |
 | [0203-remove-linked-list-elements](https://github.com/aman279-gif/DSA/tree/master/0203-remove-linked-list-elements) |
 ## Array
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/aman279-gif/DSA/tree/master/0041-first-missing-positive) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/aman279-gif/DSA/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
