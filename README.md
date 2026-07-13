@@ -80,4 +80,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/aman279-gif/DSA/tree/master/0162-find-peak-element) |
+## Enumeration
+|  |
+| ------- |
+| [1291-sequential-digits](https://github.com/aman279-gif/DSA/tree/master/1291-sequential-digits) |
 <!---LeetCode Topics End-->
