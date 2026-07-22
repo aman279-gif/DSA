@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/aman279-gif/DSA/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/aman279-gif/DSA/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/aman279-gif/DSA/tree/master/0231-power-of-two) |
+| [0292-nim-game](https://github.com/aman279-gif/DSA/tree/master/0292-nim-game) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/aman279-gif/DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/aman279-gif/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/aman279-gif/DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -121,4 +122,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/aman279-gif/DSA/tree/master/1260-shift-2d-grid) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/aman279-gif/DSA/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/aman279-gif/DSA/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
