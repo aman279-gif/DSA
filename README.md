@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/aman279-gif/DSA/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/aman279-gif/DSA/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/aman279-gif/DSA/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/aman279-gif/DSA/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/aman279-gif/DSA/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/aman279-gif/DSA/tree/master/0231-power-of-two) |
 | [0292-nim-game](https://github.com/aman279-gif/DSA/tree/master/0292-nim-game) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/aman279-gif/DSA/tree/master/0067-add-binary) |
 | [0151-reverse-words-in-a-string](https://github.com/aman279-gif/DSA/tree/master/0151-reverse-words-in-a-string) |
 ## Binary Search
 |  |
@@ -125,11 +127,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/aman279-gif/DSA/tree/master/0067-add-binary) |
 | [1260-shift-2d-grid](https://github.com/aman279-gif/DSA/tree/master/1260-shift-2d-grid) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/aman279-gif/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/aman279-gif/DSA/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/aman279-gif/DSA/tree/master/0231-power-of-two) |
 ## Matrix
 |  |
