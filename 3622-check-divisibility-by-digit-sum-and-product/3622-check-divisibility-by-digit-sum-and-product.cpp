@@ -15,7 +15,9 @@ public:
 
             temp = temp /10;
         }
-         
-        return n % (sum + pro) == 0;
+        
+        if(n % (sum + pro) == 0) return true ;
+
+        else return false;
     }
 };
