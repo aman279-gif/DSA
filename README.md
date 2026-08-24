@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/aman279-gif/DSA/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/aman279-gif/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/aman279-gif/DSA/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/aman279-gif/DSA/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/aman279-gif/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aman279-gif/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/aman279-gif/DSA/tree/master/1331-rank-transform-of-an-array) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/aman279-gif/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/aman279-gif/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/aman279-gif/DSA/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/aman279-gif/DSA/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/aman279-gif/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [1331-rank-transform-of-an-array](https://github.com/aman279-gif/DSA/tree/master/1331-rank-transform-of-an-array) |
 | [1512-number-of-good-pairs](https://github.com/aman279-gif/DSA/tree/master/1512-number-of-good-pairs) |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/aman279-gif/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/aman279-gif/DSA/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/aman279-gif/DSA/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/aman279-gif/DSA/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/aman279-gif/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aman279-gif/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/aman279-gif/DSA/tree/master/0877-stone-game) |
@@ -194,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/aman279-gif/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/aman279-gif/DSA/tree/master/0229-majority-element-ii) |
 | [1512-number-of-good-pairs](https://github.com/aman279-gif/DSA/tree/master/1512-number-of-good-pairs) |
 | [2029-stone-game-ix](https://github.com/aman279-gif/DSA/tree/master/2029-stone-game-ix) |
 ## Heap (Priority Queue)
@@ -230,4 +234,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2029-stone-game-ix](https://github.com/aman279-gif/DSA/tree/master/2029-stone-game-ix) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/aman279-gif/DSA/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
