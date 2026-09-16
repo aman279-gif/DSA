@@ -205,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/aman279-gif/DSA/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/aman279-gif/DSA/tree/master/0231-power-of-two) |
+| [2595-number-of-even-and-odd-bits](https://github.com/aman279-gif/DSA/tree/master/2595-number-of-even-and-odd-bits) |
 ## Matrix
 |  |
 | ------- |
