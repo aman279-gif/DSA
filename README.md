@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/aman279-gif/DSA/tree/master/0002-add-two-numbers) |
+| [0029-divide-two-integers](https://github.com/aman279-gif/DSA/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/aman279-gif/DSA/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/aman279-gif/DSA/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/aman279-gif/DSA/tree/master/0067-add-binary) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/aman279-gif/DSA/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/aman279-gif/DSA/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/aman279-gif/DSA/tree/master/0231-power-of-two) |
 | [2595-number-of-even-and-odd-bits](https://github.com/aman279-gif/DSA/tree/master/2595-number-of-even-and-odd-bits) |
