@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/aman279-gif/DSA/tree/master/0041-first-missing-positive) |
 | [0066-plus-one](https://github.com/aman279-gif/DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/aman279-gif/DSA/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/aman279-gif/DSA/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/aman279-gif/DSA/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/aman279-gif/DSA/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/aman279-gif/DSA/tree/master/0162-find-peak-element) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/aman279-gif/DSA/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/aman279-gif/DSA/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/aman279-gif/DSA/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/aman279-gif/DSA/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/aman279-gif/DSA/tree/master/0231-power-of-two) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/aman279-gif/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
@@ -277,4 +279,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/aman279-gif/DSA/tree/master/0836-rectangle-overlap) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/aman279-gif/DSA/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
