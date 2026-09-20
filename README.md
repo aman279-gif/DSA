@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/aman279-gif/DSA/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/aman279-gif/DSA/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/aman279-gif/DSA/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/aman279-gif/DSA/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/aman279-gif/DSA/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/aman279-gif/DSA/tree/master/0231-power-of-two) |
 | [0292-nim-game](https://github.com/aman279-gif/DSA/tree/master/0292-nim-game) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/aman279-gif/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0069-sqrtx](https://github.com/aman279-gif/DSA/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/aman279-gif/DSA/tree/master/0162-find-peak-element) |
 | [0349-intersection-of-two-arrays](https://github.com/aman279-gif/DSA/tree/master/0349-intersection-of-two-arrays) |
 ## Enumeration
@@ -288,4 +290,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/aman279-gif/DSA/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/aman279-gif/DSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
