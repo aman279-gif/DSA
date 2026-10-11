@@ -14,13 +14,13 @@ class Solution {
 public:
     int diameter = 0;
 
-    int height(TreeNode* root) {
+    int findmax(TreeNode* root) {
         if (root == NULL) {
             return 0;
         }
 
-        int lh = height(root->left);
-        int rh = height(root->right);
+        int lh = findmax(root->left);
+        int rh = findmax(root->right);
 
         diameter = max(diameter, lh + rh);
 
@@ -28,7 +28,7 @@ public:
     }
 
     int diameterOfBinaryTree(TreeNode* root) {
-        height(root);
+        findmax(root);
         return diameter;
     }
 };
