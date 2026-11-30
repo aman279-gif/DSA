@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/aman279-gif/DSA/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/aman279-gif/DSA/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/aman279-gif/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0455-assign-cookies](https://github.com/aman279-gif/DSA/tree/master/0455-assign-cookies) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/aman279-gif/DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/aman279-gif/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Divide and Conquer
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/aman279-gif/DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/aman279-gif/DSA/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/aman279-gif/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0455-assign-cookies](https://github.com/aman279-gif/DSA/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aman279-gif/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/aman279-gif/DSA/tree/master/1331-rank-transform-of-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/aman279-gif/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/aman279-gif/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/aman279-gif/DSA/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/aman279-gif/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0455-assign-cookies](https://github.com/aman279-gif/DSA/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aman279-gif/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/aman279-gif/DSA/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/aman279-gif/DSA/tree/master/0904-fruit-into-baskets) |
@@ -261,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/aman279-gif/DSA/tree/master/0455-assign-cookies) |
 | [1323-maximum-69-number](https://github.com/aman279-gif/DSA/tree/master/1323-maximum-69-number) |
 | [2029-stone-game-ix](https://github.com/aman279-gif/DSA/tree/master/2029-stone-game-ix) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/aman279-gif/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -353,4 +357,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/aman279-gif/DSA/tree/master/0144-binary-tree-preorder-traversal) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/aman279-gif/DSA/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
