@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/aman279-gif/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/aman279-gif/DSA/tree/master/0014-longest-common-prefix) |
 | [0041-first-missing-positive](https://github.com/aman279-gif/DSA/tree/master/0041-first-missing-positive) |
+| [0048-rotate-image](https://github.com/aman279-gif/DSA/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/aman279-gif/DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/aman279-gif/DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/aman279-gif/DSA/tree/master/0078-subsets) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/aman279-gif/DSA/tree/master/0002-add-two-numbers) |
 | [0029-divide-two-integers](https://github.com/aman279-gif/DSA/tree/master/0029-divide-two-integers) |
+| [0048-rotate-image](https://github.com/aman279-gif/DSA/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/aman279-gif/DSA/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/aman279-gif/DSA/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/aman279-gif/DSA/tree/master/0067-add-binary) |
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/aman279-gif/DSA/tree/master/0048-rotate-image) |
 | [1260-shift-2d-grid](https://github.com/aman279-gif/DSA/tree/master/1260-shift-2d-grid) |
 | [2643-row-with-maximum-ones](https://github.com/aman279-gif/DSA/tree/master/2643-row-with-maximum-ones) |
 ## Brainteaser
