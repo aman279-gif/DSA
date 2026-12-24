@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/aman279-gif/DSA/tree/master/0904-fruit-into-baskets) |
 | [1331-rank-transform-of-an-array](https://github.com/aman279-gif/DSA/tree/master/1331-rank-transform-of-an-array) |
 | [1512-number-of-good-pairs](https://github.com/aman279-gif/DSA/tree/master/1512-number-of-good-pairs) |
+| [2262-total-appeal-of-a-string](https://github.com/aman279-gif/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/aman279-gif/DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/aman279-gif/DSA/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3731-find-missing-elements](https://github.com/aman279-gif/DSA/tree/master/3731-find-missing-elements) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/aman279-gif/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0504-base-7](https://github.com/aman279-gif/DSA/tree/master/0504-base-7) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/aman279-gif/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2262-total-appeal-of-a-string](https://github.com/aman279-gif/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/aman279-gif/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/aman279-gif/DSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3983-subsequence-after-one-replacement](https://github.com/aman279-gif/DSA/tree/master/3983-subsequence-after-one-replacement) |
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/aman279-gif/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0877-stone-game](https://github.com/aman279-gif/DSA/tree/master/0877-stone-game) |
+| [2262-total-appeal-of-a-string](https://github.com/aman279-gif/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/aman279-gif/DSA/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 ## Trie
 |  |
