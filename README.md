@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/aman279-gif/DSA/tree/master/0319-bulb-switcher) |
 | [0504-base-7](https://github.com/aman279-gif/DSA/tree/master/0504-base-7) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aman279-gif/DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/aman279-gif/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/aman279-gif/DSA/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/aman279-gif/DSA/tree/master/0877-stone-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/aman279-gif/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/aman279-gif/DSA/tree/master/0137-single-number-ii) |
 | [0231-power-of-two](https://github.com/aman279-gif/DSA/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/aman279-gif/DSA/tree/master/0260-single-number-iii) |
+| [0672-bulb-switcher-ii](https://github.com/aman279-gif/DSA/tree/master/0672-bulb-switcher-ii) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/aman279-gif/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2595-number-of-even-and-odd-bits](https://github.com/aman279-gif/DSA/tree/master/2595-number-of-even-and-odd-bits) |
 ## Matrix
@@ -355,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/aman279-gif/DSA/tree/master/0102-binary-tree-level-order-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/aman279-gif/DSA/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
@@ -368,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/aman279-gif/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/aman279-gif/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/aman279-gif/DSA/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/aman279-gif/DSA/tree/master/0672-bulb-switcher-ii) |
 ## DP on Trees
 |  |
 | ------- |
