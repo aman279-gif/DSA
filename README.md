@@ -206,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0504-base-7](https://github.com/aman279-gif/DSA/tree/master/0504-base-7) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/aman279-gif/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2262-total-appeal-of-a-string](https://github.com/aman279-gif/DSA/tree/master/2262-total-appeal-of-a-string) |
+| [2278-percentage-of-letter-in-string](https://github.com/aman279-gif/DSA/tree/master/2278-percentage-of-letter-in-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/aman279-gif/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/aman279-gif/DSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aman279-gif/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
