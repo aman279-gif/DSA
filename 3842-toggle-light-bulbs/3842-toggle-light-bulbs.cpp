@@ -11,7 +11,7 @@ public:
 
     vector<int> ans;
     for (int i = 1; i <= 100; ++i){
-        if (st[i]) {
+        if (st[i] == 1) {
            ans.push_back(i);
         }
     }
