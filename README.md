@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/aman279-gif/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/aman279-gif/DSA/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/aman279-gif/DSA/tree/master/3876-construct-uniform-parity-array-ii) |
+| [4020-elevator-requests-i](https://github.com/aman279-gif/DSA/tree/master/4020-elevator-requests-i) |
 ## Math
 |  |
 | ------- |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3842-toggle-light-bulbs](https://github.com/aman279-gif/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/aman279-gif/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3894-traffic-signal-color](https://github.com/aman279-gif/DSA/tree/master/3894-traffic-signal-color) |
+| [4020-elevator-requests-i](https://github.com/aman279-gif/DSA/tree/master/4020-elevator-requests-i) |
 ## Bit Manipulation
 |  |
 | ------- |
