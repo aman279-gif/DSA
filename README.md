@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/aman279-gif/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/aman279-gif/DSA/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/aman279-gif/DSA/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/aman279-gif/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4020-elevator-requests-i](https://github.com/aman279-gif/DSA/tree/master/4020-elevator-requests-i) |
 ## Math
 |  |
@@ -358,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/aman279-gif/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/aman279-gif/DSA/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aman279-gif/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/aman279-gif/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Newton's Method
 |  |
 | ------- |
